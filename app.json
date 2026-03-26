@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "禅境",
+    "slug": "ZenSanctuary",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D12"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.zensanctuary.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "用于显示附近道友位置",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "用于显示附近道友位置"
+      }
+    },
+    "android": {
+      "package": "com.zensanctuary.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D0D12"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "用于显示附近道友位置"
+        }
+      ]
+    ]
+  }
+}
